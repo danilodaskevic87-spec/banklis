@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<title>Сервіси</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="box">
+<h2>🛎 Сервіси</h2>
+<p>Баланс: <b><span id="balance">0</span></b></p>
+
+<div class="service">🍽 Їжа <button onclick="buy(10)">-10</button></div>
+<div class="service">💧 Вода <button onclick="buy(5)">-5</button></div>
+<div class="service">🥤 Кола <button onclick="buy(12)">-12</button></div>
+<div class="service">🍬 Цукерка <button onclick="buy(3)">-3</button></div>
+<div class="service">🍊 Мандарини <button onclick="buy(8)">-8</button></div>
+<div class="service">🍌 Банан <button onclick="buy(7)">-7</button></div>
+<div class="service">🧖 Масаж <button onclick="buy(150)">-150</button></div>
+<div class="service">🍽 Принести з кухні <button onclick="buy(120)">-120</button></div>
+
+<br>
+<a href="index.html"><button type="button">← Назад</button></a>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>

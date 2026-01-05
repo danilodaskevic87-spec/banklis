@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<title>Лісова Пісня</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="box">
+<h2>🌲 Лісова Пісня</h2>
+
+<div id="loginBox">
+  <input id="email" placeholder="Email">
+  <input id="password" type="password" placeholder="Пароль">
+  <button onclick="login()">Увійти</button>
+</div>
+
+<div id="panel" class="hidden">
+  <p>👤 <b id="name"></b></p>
+  <p>💰 Баланс: <b><span id="balance">0</span></b></p>
+  <p id="vip"></p>
+
+  <a href="services.html"><button type="button">🛎 Послуги</button></a>
+  <a href="kayf.html"><button type="button">😎 Кайф-зона</button></a>
+  <button onclick="topUp()">💳 Поповнити (Privat24)</button>
+  <button onclick="logout()">🚪 Вийти</button>
+</div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
